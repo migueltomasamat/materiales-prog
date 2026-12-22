@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 310" width="220" height="310" role="img" aria-label="Core Java, Volume I: Fundamentals (13.ª ed.)">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#b45309"/>
+      <stop offset="100%" stop-color="#78350f"/>
+    </linearGradient>
+  </defs>
+  <rect width="220" height="310" rx="12" fill="url(#bg)"/>
+  <rect x="0" y="0" width="14" height="310" fill="rgba(0,0,0,0.22)"/>
+  <rect x="26" y="24" width="170" height="24" rx="6" fill="rgba(255,255,255,0.16)"/>
+  <text x="111" y="40" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="#ffffff" letter-spacing="1">PROGRAMACIÓN · 0485</text>
+  <text x="28" y="108" font-family="system-ui,sans-serif" font-size="15" font-weight="800" fill="#ffffff">Core Java, Volume I: Funda…</text>
+  <line x1="28" y1="126" x2="190" y2="126" stroke="rgba(255,255,255,0.35)" stroke-width="1.5"/>
+  <text x="28" y="152" font-family="system-ui,sans-serif" font-size="11" fill="rgba(255,255,255,0.92)">Cay S. Horstmann</text>
+  <rect x="28" y="246" width="164" height="40" rx="8" fill="rgba(0,0,0,0.24)"/>
+  <text x="38" y="264" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">Pearson / Oracle Press</text>
+  <text x="38" y="279" font-family="system-ui,sans-serif" font-size="10" fill="rgba(255,255,255,0.85)">Edición 2024</text>
+</svg>
